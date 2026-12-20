@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: shield fatigue -->
+  <TRS_ShieldFatigue.label>shield fatigue</TRS_ShieldFatigue.label>
+  <!-- EN: Shield Fatigue -->
+  <TRS_ShieldFatigue.description>Shield Fatigue</TRS_ShieldFatigue.description>
+  <!-- EN: minor -->
+  <TRS_ShieldFatigue.stages.minor.label>minor</TRS_ShieldFatigue.stages.minor.label>
+  <!-- EN: major -->
+  <TRS_ShieldFatigue.stages.major.label>major</TRS_ShieldFatigue.stages.major.label>
+  <!-- EN: severe -->
+  <TRS_ShieldFatigue.stages.severe.label>severe</TRS_ShieldFatigue.stages.severe.label>
+  <!-- EN: extreme -->
+  <TRS_ShieldFatigue.stages.extreme.label>extreme</TRS_ShieldFatigue.stages.extreme.label>
+</LanguageData>

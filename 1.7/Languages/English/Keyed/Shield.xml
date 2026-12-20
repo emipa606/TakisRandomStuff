@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TRS_ShieldNotEquipped>no shield equipped</TRS_ShieldNotEquipped>
+  <TRS_ShieldBlockMeleeNever>shield never blocks melee attacks</TRS_ShieldBlockMeleeNever>
+  <TRS_ShieldBlockRangedNever>shield never blocks ranged attacks</TRS_ShieldBlockRangedNever>
+  <TRS_ShieldAbsorbDamageNever>shield never absorbs damage from a blocked attack</TRS_ShieldAbsorbDamageNever>
+  <TRS_ShieldHitPointAutoDiscardThreshold>Discard threshold</TRS_ShieldHitPointAutoDiscardThreshold>
+  <TRS_ShieldHitPointAutoDiscardThresholdEx>The hit points percentage threshold when the shield is automatically discarded by the wielder</TRS_ShieldHitPointAutoDiscardThresholdEx>
+  <TRS_ShieldHitPointAutoDiscardThresholdNever>shield is never automatically discarded by the wielder</TRS_ShieldHitPointAutoDiscardThresholdNever>
+  <TRS_ShieldDamageToFatigueFactor>Damage to fatigue factor</TRS_ShieldDamageToFatigueFactor>
+  <TRS_ShieldDamageToFatigueFactorEx>How much percent of the damage is converted to fatigue damage on a blocked attack.</TRS_ShieldDamageToFatigueFactorEx>
+  <TRS_ShieldDamageToFatigueFactorNever>shield wielder never gets fatigued from a blocked attack</TRS_ShieldDamageToFatigueFactorNever>
+</LanguageData>

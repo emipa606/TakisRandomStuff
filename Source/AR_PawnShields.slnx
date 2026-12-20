@@ -1,0 +1,63 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="AR_PawnShields/AR_PawnShields.csproj" Type="01a2956e-2365-79ff-ab24-c4064ac6dc53" />
+  <Folder Name="/.github/">
+    <File Path="../.github/copilot-instructions.md" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs/">
+    <File Path="../1.7/Defs/ThingDefs/RealBrewing.xml" />
+    <File Path="../1.7/Defs/ThingDefs/UnfinishedThings.xml" />
+    <File Path="../1.7/Defs/ThingDefs/WoodenTables1x1.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/MealDefs/">
+    <File Path="../1.7/Defs/MealDefs/CuredMeat.xml" />
+    <File Path="../1.7/Defs/MealDefs/MealDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs/Neolithic/Production/">
+    <File Path="../1.7/Defs/ThingDefs/Neolithic/Production/Smelter.xml" />
+    <File Path="../1.7/Defs/ThingDefs/Neolithic/Production/StoneTables.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ShieldDefs/">
+    <File Path="../1.7/Defs/ShieldDefs/WoodenShield.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingCategories/">
+    <File Path="../1.7/Defs/ThingCategories/ThingCategories.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/DamageDefs/">
+    <File Path="../1.7/Defs/DamageDefs/NewDamageDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/owlchemist.simplefxsmoke.xml" />
+    <File Path="../1.7/Patches/RC2.xml" />
+    <File Path="../1.7/Patches/VanillaExpanded.VPlantsEMore.xml" />
+    <File Path="../1.7/Patches/WorkGivers.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/RecipeDefs/">
+    <File Path="../1.7/Defs/RecipeDefs/Chisel.xml" />
+    <File Path="../1.7/Defs/RecipeDefs/RecipeMealDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/WeaponDefs/" />
+  <Folder Name="/XML/1.7/Defs/WeaponDefs/Neolithic/">
+    <File Path="../1.7/Defs/WeaponDefs/Neolithic/NeolithicStoneWeapons.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs/Neolithic/">
+    <File Path="../1.7/Defs/ThingDefs/Neolithic/Neolitic Spots.xml" />
+  </Folder>
+  <Folder Name="/XML/" />
+  <Folder Name="/XML/1.7/" />
+  <Folder Name="/XML/1.7/Defs/" />
+  <Folder Name="/XML/1.7/Defs/AlchemicalDefs/">
+    <File Path="../1.7/Defs/AlchemicalDefs/HerbsDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/PlantDefsCultivate/">
+    <File Path="../1.7/Defs/PlantDefsCultivate/OatsPlant.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThoughtDefs/">
+    <File Path="../1.7/Defs/ThoughtDefs/FoodThoughts.xml" />
+  </Folder>
+</Solution>
